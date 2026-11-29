@@ -1,4 +1,4 @@
-# 🐰 GitHub Profile Professional Audit Tool
+# GitHub Profile Professional Audit Tool
 
 A single-page interactive web tool designed for students on a computing course to self-assess whether their GitHub profile meets professional standards. Built with plain HTML, CSS, and JavaScript — no frameworks, no dependencies, no installation required.
 
@@ -14,7 +14,7 @@ Use this in conjinction with:
 
 ---
 
-## 📋 About the Activity
+## About the Activity
 
 When applying for placements, apprenticeships, or graduate roles in the tech industry, a GitHub profile is often the first thing a prospective employer will look at. This tool guides students through a structured self-audit of their profile, helping them understand what a professional developer presence looks like and where they may need to make improvements.
 
@@ -22,7 +22,7 @@ Students work through six key criteria, marking each one as **Yes** or **No**. O
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 By completing this activity, students will be able to:
 
@@ -33,7 +33,7 @@ By completing this activity, students will be able to:
 
 ---
 
-## ✅ The Six Audit Criteria
+## The Six Audit Criteria
 
 The checklist covers the following areas:
 
@@ -70,7 +70,7 @@ The rabbit characters are drawn entirely in HTML5 Canvas — no images or extern
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
 ### Option 1 — GitHub Pages (Recommended)
 
@@ -95,7 +95,7 @@ Or just double-click `github-profile-checker.html` in your file explorer.
 
 ---
 
-## 🛠️ Technical Overview
+## Technical Overview
 
 | Feature | Implementation |
 |---------|---------------|
@@ -108,7 +108,7 @@ Or just double-click `github-profile-checker.html` in your file explorer.
 
 ---
 
-## 🎓 Suggested Classroom Activity
+## Suggested Classroom Activity
 
 This tool works well as a short, low-stakes activity at the start of a session or as part of a broader unit on professional skills and employability.
 
@@ -133,7 +133,7 @@ This tool works well as a short, low-stakes activity at the start of a session o
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Suggestions and improvements are welcome. If you would like to add new criteria, adjust the scoring threshold, or improve the rabbit illustrations, feel free to open an issue or submit a pull request.
 
