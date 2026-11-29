@@ -1,12 +1,10 @@
 # GitHub Profile Professional Audit Tool
 
-A single-page interactive web tool designed for students on a computing course to self-assess whether their GitHub profile meets professional standards. Built with plain HTML, CSS, and JavaScript — no frameworks, no dependencies, no installation required.
+A single-page interactive web tool designed for students on a computing course to self-assess whether their GitHub profile meets professional standards.
 
-Use this in conjinction with:
+Use this in conjunction with:
 
-[Creating a professional GitHub profile](https://martinsolent.github.io/github_profile_walk-thru/)
-
-[Optimising Your GitHub Profile](https://martinsolent.github.io/github_profile_walk-thru/)
+[Creating or optimising your GitHub profile](https://martinsolent.github.io/github_profile_walk-thru/)
 
 [GitHub Pages for hosting web content](https://github.com/martinsolent/GitHub_Pages_2023)
 
@@ -66,46 +64,6 @@ Once all six criteria have been assessed, the tool reveals one of two results:
 | 🎓 **Professional** | 4 or more Yes | A smart, well-dressed rabbit in academic cap and gown, diploma in hand. Your profile is ready for the world. |
 | 😱 **Prankster** | 3 or fewer Yes | A stressed, dishevelled rabbit clutching a broken laptop showing a 404 error. Time to sort that profile out! |
 
-The rabbit characters are drawn entirely in HTML5 Canvas — no images or external assets required.
-
----
-
-## How to Use
-
-### Option 1 — GitHub Pages (Recommended)
-
-1. Fork or clone this repository
-2. Go to **Settings → Pages** in your repository
-3. Set the source to the `main` branch and the root folder
-4. Visit the generated GitHub Pages URL and share it with your students
-
-### Option 2 — Run Locally
-
-No build step or server is needed. Simply open the file in any modern browser:
-
-```bash
-# Clone the repository
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-
-# Open the file directly
-open github-profile-checker.html
-```
-
-Or just double-click `github-profile-checker.html` in your file explorer.
-
----
-
-## Technical Overview
-
-| Feature | Implementation |
-|---------|---------------|
-| Styling | Pure CSS with custom properties and a dark GitHub-inspired theme |
-| Fonts | Google Fonts — Space Mono & Syne |
-| Rabbit illustrations | HTML5 Canvas API, hand-coded drawing functions |
-| Interactivity | Vanilla JavaScript, no frameworks |
-| Dependencies | None — fully self-contained single HTML file |
-| Browser support | All modern browsers (Chrome, Firefox, Safari, Edge) |
-
 ---
 
 ## Suggested Classroom Activity
@@ -127,7 +85,9 @@ This tool works well as a short, low-stakes activity at the start of a session o
 
 ```
 /
-├── github-profile-checker.html   # The complete tool — a single self-contained file
+├── index.html                    # Introduction page for the activity
+├── github-profile-checker.html   # The audit tool
+├── LICENSE                       # MIT licence
 └── README.md                     # This file
 ```
 
@@ -141,4 +101,4 @@ Suggestions and improvements are welcome. If you would like to add new criteria,
 
 ## 📄 Licence
 
-This project is open source and free to use for educational purposes. Feel free to adapt it for your own course or institution.
+This project is MIT licensed (see [LICENSE](LICENSE)), © 2026 Martin Reid. You're welcome to reuse and adapt it for your own course or institution, as long as you keep the copyright and licence notice.
